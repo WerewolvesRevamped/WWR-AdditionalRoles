@@ -1,0 +1,10 @@
+**Reindeer** | Attribute
+__Basics__
+Every night, the Reindeer may pick a player to bring a present to. In the morning, that player learns they have received a present (but not what it contains).
+Once a player dies, they get to open all their presents. All presents from a Reindeer contain 50 coins.
+You may only pick each player once. 
+
+__Formalized__
+End Night: [Attribute: @Selection lacks `Presented:Self`]
+  • Reveal `You have received a present` to @Selection[player]
+  • Apply `Presented` to @Selection (~Persistent)

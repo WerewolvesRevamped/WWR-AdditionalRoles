@@ -1,5 +1,6 @@
-**Smart** | Extra Miscellaneous - Modifier | Variant
+**Smart** | Attribute
 __Basics__
-At the start of the game a Smart player is told some of the roles on the role list.
-__Edge Cases__
-The Smart modifier can only be used in games with a partial or private role list.
+The Smart players starts out with some information about the role list.
+
+__Formalized__
+Starting: Learn `%PartialRoleList%`
