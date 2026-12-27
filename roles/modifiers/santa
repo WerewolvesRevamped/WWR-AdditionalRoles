@@ -1,0 +1,10 @@
+**Santa** | Attribute
+__Basics__
+Every night, the Santa may pick a player to bring a present to. In the morning, that player learns they have received a present (but not what it contains).
+Once a player dies, they get to open all their presents. All presents from a Santa contain a regular loot box.
+You may only pick each player once. 
+
+__Formalized__
+End Night: [Attribute: @Selection lacks `Presented:Self`]
+  • Reveal `You have received a message` to @Selection
+  • Apply `Presented` to @Selection (~Persistent)
