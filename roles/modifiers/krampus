@@ -5,6 +5,6 @@ Once a player dies, they get to open all their presents. All presents from a Kra
 You may only pick each player once. 
 
 __Formalized__
-End Night: [Attribute: @Selection lacks `Presented:Self`]
+End Night: [Attribute: @Selection lacks `Presented:Self`] |present.1|
   • Reveal `You have received a present` to @Selection[player]
   • Apply `Presented` to @Selection (~Persistent)
