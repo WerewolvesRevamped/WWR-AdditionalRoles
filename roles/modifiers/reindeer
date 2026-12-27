@@ -6,5 +6,5 @@ You may only pick each player once.
 
 __Formalized__
 End Night: [Attribute: @Selection lacks `Presented:Self`]
-  • Reveal `You have received a message` to @Selection
+  • Reveal `You have received a message` to @Selection[player]
   • Apply `Presented` to @Selection (~Persistent)
